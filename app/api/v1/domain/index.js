@@ -17,12 +17,14 @@ module.exports = {
   Governor: require('./governor'),
   House: require('./house'),
   Indexer: require('./indexer'),
+  Media: require('./media'),
   Profile: require('./profile'),
   Search: require('./search'),
   Senate: require('./senate'),
   Settings: require('./settings'),
   State: require('./state'),
   Tag: require('./tag'),
+  TopicWatcher: require('./topic_watcher'),
   User: require('./user'),
   Util: require('./util')
 };
